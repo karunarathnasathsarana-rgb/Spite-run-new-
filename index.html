@@ -18,5 +18,10 @@
   <body class="overflow-hidden select-none bg-[#171513] text-[#1c1917]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js');
+}
+    </script>
   </body>
 </html>
