@@ -1,0 +1,6 @@
+{
+  "name": "False Floor",
+  "description": "A minimalist precision troll platformer with deceptive traps, crisp physics, and instant zero-friction respawns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
