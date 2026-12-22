@@ -1,0 +1,13 @@
+{
+  "name": "Level Devil",
+  "short_name": "Level Devil",
+  "description": "Level Devil - False Floor platformer game",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#7A3E00",
+  "theme_color": "#8B0000",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
